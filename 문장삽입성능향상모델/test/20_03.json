@@ -1,0 +1,17 @@
+{
+  "year_month": "20_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Historians and sociologists of science have recently corrected this claim by showing how senses other than seeing, including listening, have been significant in the development of knowledge, notable in the laboratory.",
+      "raw_text": "If there is any field that is associated with seeing rather than with hearing, it is science. Scholars who emphasize the visual bias in Western culture even point to science as their favorite example. ( ①) Because doing research seems impossible without using images, graphs, and diagrams, science is ― in their view ― a visual endeavor par excellence. ( ②) They stress that scientific work involves more than visual observation. ( ③) The introduction of measurement devices that merely seem to require the reading of results and thus seeing has not ruled out the deployment of the scientists’ other senses. ( ④) On the contrary, scientific work in experimental settings often calls for bodily skills, one of which is listening. ( ⑤) The world of science itself, however, still considers listening a less objective entrance into knowledge production than seeing.\",",
+      "answer": 2
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"This contrasts with the arrival of the power loom, which replaced hand­loom weavers performing existing tasks and therefore prompted opposition as weavers found their incomes threatened.",
+      "raw_text": "Attitudes toward technological progress are shaped by how people’s incomes are affected by it. Economists think about progress in terms of enabling and replacing technologies. ( ①) The telescope, whose invention allowed astronomers to gaze at the moons of Jupiter, did not displace laborers in large numbers ─instead, it enabled us to perform new and previously unimaginable tasks. ( ②) Thus, it stands to reason that when technologies take the form of capital that replaces workers, they are more likely to be resisted. ( ③) The spread of every technology is a decision, and if some people stand to lose their jobs as a consequence, adoption will not be frictionless. ( ④) Progress is not inevitable and for some it is not even desirable. ( ⑤) Though it is often taken as a given, there is no fundamental reason why technological ingenuity should always be allowed to thrive.\",",
+      "answer": 2
+    }
+  }
+}

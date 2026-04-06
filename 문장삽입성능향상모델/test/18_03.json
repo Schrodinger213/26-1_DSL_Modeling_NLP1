@@ -1,0 +1,17 @@
+{
+  "year_month": "18_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"They even ignored a dying gaslight industry’s warning to its few remaining customers that electric light projected a toxic ray that would turn their skin green and increase their death rate.",
+      "raw_text": "Recovering from a series of early failures, Edison regained his reputation as a great inventor, and electric wiring in the home gained wide acceptance. ( ①) It wasn’t that people necessarily became less fearful of electricity, but rather, as they became more familiar with it, they began to believe that the risks could be managed with some safety precautions. ( ②) People began to accept the trade­off of the risk of accidental death from electricity for better and cheaper lighting and work­saving electrical appliances. ( ③) They simultaneously experienced a lower risk of candle and gaslight fires. ( ④) This made­up claim was seen by the public as the scare tactic that it was, and they were unmoved. ( ⑤) Gas lighting in homes soon disappeared, and the death rate from house fires decreased accordingly.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"And yet for many potential subjects, cooperating with journalists is still a bargain worth striking.",
+      "raw_text": "In today’s digital environment, appearing in the mainstream news is still an important way citizens can communicate with a broader community about events and issues. ( ①) Journalists can provide credibility, status, and a guaranteed large audience that many citizens do not feel they can get any other way. ( ②) However, to access those benefits, subjects must yield control to journalists over how their stories are told to the public. ( ③) That is a big risk, since news stories have a great deal of credibility with their audiences: whether subjects themselves feel the news coverage is accurate or not, they will have to deal with the consequences of many people believing it. ( ④) If news coverage portrays them as socially deviant or otherwise morally unfit, the resulting stigma can be profound and enduring. ( ⑤) The benefits of addressing, or simply displaying oneself to, a large news audience can be so great that many subjects conclude they are worth the risks of being misrepresented.\",",
+      "answer": 5
+    }
+  }
+}

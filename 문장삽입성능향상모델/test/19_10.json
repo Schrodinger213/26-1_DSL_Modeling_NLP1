@@ -1,0 +1,17 @@
+{
+  "year_month": "19_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"It would be easy to assume that if you put a group of high­IQ people together, naturally they would exhibit a high collective intelligence.",
+      "raw_text": "For decades, we have been measuring intelligence at the individual level, just as we have been measuring creativity, engagement, and grit. ( ①) But it turns out we were failing to measure something with far greater impact. ( ②) As reported in the journal Science, researchers from MIT, Union College, and Carnegie Mellon have finally found a method for systematically measuring the intelligence of a group as opposed to an individual. ( ③) Just as we evaluate how successful an individual student will be at solving a problem, we are now able to predict how successful a group of people will be at solving a problem or problems. ( ④) But that’s not what happens. ( ⑤) Indeed, their research found that a team on which each person was merely average in their individual abilities but possessed a collective intelligence would continually exhibit higher success rates than a team of individual geniuses.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"However, at present the biological approach cannot explain creativity and all of the evidence suggests that creativity is not coded in our genes.",
+      "raw_text": "Biology is the smallest level at which we could explain creativity. Biology’s units of analysis are genes, DNA, and specific regions of the human brain. ( ①) In general, scientists agree that explanations at such lower levels of analysis are more general, more universal, more powerful, and have fewer exceptions than explanations at higher levels of analysis — like the explanations of psychology or sociology. ( ②) It always makes scientific sense to start your study by attempting to explain something at the lowest possible level. ( ③) And decades of study have found no evidence that creativity is localized to any specific brain region; in fact, all of the evidence suggests that creativity is a whole­brain function, drawing on many diverse areas of the brain in a complex systemic fashion. ( ④) And there is no evidence of a link between mental illness and creativity. ( ⑤) To explain creativity, we need to look to the higher levels of explanation offered by psychology, sociology, and history.\",",
+      "answer": 3
+    }
+  }
+}

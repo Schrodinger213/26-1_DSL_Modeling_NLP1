@@ -1,0 +1,22 @@
+# 모델 가중치 (용량 큼)
+*.pth
+*.pkl
+*.bin
+
+# 대용량 데이터
+arxiv-metadata-oai-snapshot.json
+
+# 학습 중간 체크포인트 / 파싱 캐시
+순서배열성능향상모델/checkpoints/
+순서배열성능향상모델/data/parsed/
+문장삽입성능향상모델/epoch_2/
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

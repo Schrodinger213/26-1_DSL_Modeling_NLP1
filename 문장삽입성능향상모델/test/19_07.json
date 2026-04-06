@@ -1,0 +1,17 @@
+{
+  "year_month": "19_07",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Russian poets whose work circulates in privately copied typescripts do that, as did Emily Dickinson.",
+      "raw_text": "To say that the artist must have the cooperation of others for the art work to occur as it finally does does not mean that he cannot work without that cooperation. ( ①) The art work, after all, need not occur as it does, but can take many other forms, including those which allow it to be done without others’ help. ( ②) Thus, though poets do depend on printers and publishers, one can produce poetry without them. ( ③) In both cases, the poetry does not circulate in conventional print because the artist would not accept the censorship or rewriting imposed by those who would publish the work. ( ④) The poet either has to reproduce and circulate his work himself or not have it circulated. ( ⑤) But he can still write poetry.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Grazing animals have different kinds of adaptations that overcome these deterrents.",
+      "raw_text": "Coevolution is the concept that two or more species of organisms can reciprocally influence the evolutionary direction of the other. In other words, organisms affect the evolution of other organisms. Since all organisms are influenced by other organisms, this is a common pattern. ( ①) For example, grazing animals and the grasses they consume have coevolved. ( ②) Grasses that are eaten by grazing animals grow from the base of the plant near the ground rather than from the tips of the branches as many plants do. ( ③) Furthermore, grasses have hard materials in their cell walls that make it difficult for animals to crush the cell walls and digest them. ( ④) Many grazers have teeth that are very long or grow continuously to compensate for the wear associated with grinding hard cell walls. ( ⑤) Others, such as cattle, have complicated digestive tracts that allow microorganisms to do most of the work of digestion.\",",
+      "answer": 4
+    }
+  }
+}

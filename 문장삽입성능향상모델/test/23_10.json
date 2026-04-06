@@ -1,0 +1,17 @@
+{
+  "year_month": "23_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But when students were given “worked­examples” (such as pre­solved problems) placed between problems to solve, studying the worked­examples freed up cognitive resources that allowed students to see the key features of the problem and to analyze the steps and reasons behind problem­solving moves.",
+      "raw_text": "How can we help students manage cognitive load as they learn to perform complex tasks? One method that has proved effective in research studies is to support some aspects of a complex task while students perform the entire task. ( ①) For example, Swelter and Cooper demonstrated this with students learning to solve problems in a variety of quantitative fields from statistics to physics. ( ②) They found that when students were given typical word problems, it was possible for them to solve the problems without actually learning much. ( ③) This is because the problems themselves were sufficiently demanding that students had no cognitive resources available to learn from what they did. ( ④) The researchers found this improved students’ performance on subsequent problem solving. ( ⑤) This result, called the worked­example effect, is one example of a process called scaffolding, by which instructors temporarily relieve some of the cognitive load so that students can focus on particular dimensions of learning.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"In contrast, the other major advocate of utilitarianism, John Stuart Mill, argued for a more qualitative approach, assuming that there can be different subjective levels of pleasure.",
+      "raw_text": "Utilitarian ethics argues that all action should be directed toward achieving the greatest total amount of happiness for the largest number of people. ( ①) Utilitarian ethics assumes that all actions can be evaluated in terms of their moral worth, and so the desirability of an action is determined by its resulting hedonistic consequences. ( ②) This is a consequentialist creed, assuming that the moral value and desirability of an action can be determined from its likely outcomes. ( ③) Jeremy Bentham suggested that the value of hedonistic outcomes can be quantitatively assessed, so that the value of consequent pleasure can be derived by multiplying its intensity and its duration. ( ④) Higher­quality pleasures are more desirable than lower­quality pleasures. ( ⑤) Less sophisticated creatures (like pigs!) have an easier access to the simpler pleasures, but more sophisticated creatures like humans have the capacity to access higher pleasures and should be motivated to seek those.\",",
+      "answer": 4
+    }
+  }
+}

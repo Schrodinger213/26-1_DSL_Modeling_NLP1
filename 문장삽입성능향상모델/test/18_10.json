@@ -1,0 +1,17 @@
+{
+  "year_month": "18_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Aside from heat, magma also exchanges chemical components with the surrounding rock, modifying both the composition of the magma and the surrounding rock.",
+      "raw_text": "From the chemical point of view magma is an extremely complex system. ( ①) The chemical composition of magma does not remain constant over time but varies in response to variations in the environment in which it is located. ( ②) In contact with colder rocks, magma loses heat. ( ③) This change in temperature causes certain minerals to begin to crystallize, depriving the magma of those chemical components that are involved in the formation of the crystals while at the same time enriching the magma with other components that are not involved in the formation of the crystals. ( ④) Portions of rock can be incorporated into the magma, becoming molten or remaining as solid fragments within it. ( ⑤) In response to variations in chemical composition, temperature and most of all pressure, volatile substances contained in the magma like water or carbon dioxide can be released to form gas bubbles, producing great changes in the properties of the magma and in many cases leading to an eruption.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"This belief in the persistence of Roman law throughout European history was not unique to Goethe or the nineteenth century in which he lived.",
+      "raw_text": "Rome left an enduring legacy in many areas and multiple ways. However, one of its clearest bequests was its influence over the development of law. ( ①) There is a saying attributed to Goethe according to which Roman law was like a diving duck. ( ②) It could be swimming on the surface or diving deep in the water, but whether you saw it or not, it was always there. ( ③) It is currently shared by most historians, who usually begin the story of the development of law in Europe with Roman law. ( ④) Of course, Romans were not the first people to have a normative system, and, like all other societies, they constantly borrowed from neighboring societies, most particularly from the Hellenistic world. ( ⑤) It is also clear that Roman law evolved dramatically over time, continuously adapting to new circumstances and challenges.\",",
+      "answer": 3
+    }
+  }
+}

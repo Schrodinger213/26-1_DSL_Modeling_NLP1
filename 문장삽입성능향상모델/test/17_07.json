@@ -1,0 +1,17 @@
+{
+  "year_month": "17_07",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But equally evidently a late­acting lethal will be more stable in the gene pool than an early­acting lethal.",
+      "raw_text": "Any gene exerts its maximum effect on bodies at some particular stage of life, and lethals and semilethals are not exceptions. ( ①) Most genes exert their influence during foetal life, others during childhood, others during young adulthood, others in middle age, and yet others in old age. ( ②) Obviously lethal genes will tend to be removed from the gene pool. ( ③) A gene that is lethal in an older body may still be successful in the gene pool, provided its lethal effect does not show itself until after the body has had time to do at least some reproducing. ( ④) For instance, a gene that made old bodies develop cancer could be passed on to numerous offspring because the individuals would reproduce before they got cancer. ( ⑤) On the other hand, a gene that made young adult bodies develop cancer would not be passed on to very many offspring, and a gene that made young children develop fatal cancer would not be passed on to any offspring at all.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"At the opposite end of the spectrum are those who want to assign an exact figure to everything.",
+      "raw_text": "Attitudes to measuring in the kitchen tend to be polarized. On the one hand, there are creative spirits who claim that they never weigh or measure anything. ( ①) If you ask for a recipe from such a person, you will be told airily, “Oh, I never look at a cookbook”; if they do consult recipes, they happily play fast and loose with quantities. ( ②) Every meal they cook is pure invention, pure instinct: cooking is an art and cannot be reduced to numbers. ( ③) They view recipes as strict formulas, not to be changed. ( ④) If a recipe calls for 325 ml double cream and a carton contains only 300 ml, then such people will anxiously buy a second carton to make up the shortfall. ( ⑤) People in this group are more likely to think that what they are doing is scientific, the idea being that the more we can measure and pin cooking down, the more like science it will be.\"",
+      "answer": 3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year_month": "21_06",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"A problem, however, is that supervisors often work in locations apart from their employees and therefore are not able to observe their subordinates’ performance.",
+      "raw_text": "In most organizations, the employee’s immediate supervisor evaluates the employee’s performance. ( ①) This is because the supervisor is responsible for the employee’s performance, providing supervision, handing out assignments, and developing the employee. ( ②) Should supervisors rate employees on performance dimensions they cannot observe? ( ③) To eliminate this dilemma, more and more organizations are implementing assessments referred to as 360-degree evaluations. ( ④) Employees are rated not only by their supervisors but by coworkers, clients or citizens, professionals in other agencies with whom they work, and subordinates. ( ⑤) The reason for this approach is that often coworkers and clients or citizens have a greater opportunity to observe an employee’s performance and are in a better position to evaluate many performance dimensions.\",",
+      "answer": 2
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"This is particularly true since one aspect of sleep is decreased responsiveness to the environment.",
+      "raw_text": "The role that sleep plays in evolution is still under study. ( ①) One possibility is that it is an advantageous adaptive state of decreased metabolism for an animal when there are no more pressing activities. ( ②) This seems true for deeper states of inactivity such as hibernation during the winter when there are few food supplies, and a high metabolic cost to maintaining adequate temperature. ( ③) It may be true in daily situations as well, for instance for a prey species to avoid predators after dark. ( ④) On the other hand, the apparent universality of sleep, and the observation that mammals such as cetaceans have developed such highly complex mechanisms to preserve sleep on at least one side of the brain at a time, suggests that sleep additionally provides some vital service(s) for the organism. ( ⑤) If sleep is universal even when this potential price must be paid, the implication may be that it has important functions that cannot be obtained just by quiet, wakeful resting.\",",
+      "answer": 5
+    }
+  }
+}

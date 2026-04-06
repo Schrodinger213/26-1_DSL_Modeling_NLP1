@@ -1,0 +1,17 @@
+{
+  "year_month": "18_06",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"There is a considerable difference as to whether people watch a film about the Himalayas on television and become excited by the ‘untouched nature’ of the majestic mountain peaks, or whether they get up and go on a trek to Nepal.",
+      "raw_text": "Tourism takes place simultaneously in the realm of the imagination and that of the physical world. In contrast to literature or film, it leads to ‘real’, tangible worlds, while nevertheless remaining tied to the sphere of fantasies, dreams, wishes ― and myth. It thereby allows the ritual enactment of mythological ideas. ( ①) Even in the latter case, they remain, at least partly, in an imaginary world. ( ②) They experience moments that they have already seen at home in books, brochures and films. ( ③) Their notions of untouched nature and friendly, innocent indigenous people will probably be confirmed. ( ④) But now this confirmation is anchored in a physical experience. ( ⑤) The myth is thus transmitted in a much more powerful way than by television, movies or books.\",",
+      "answer": 1
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"There are also clinical cases that show the flip side of this coin.",
+      "raw_text": "Humans can tell lies with their faces. Although some are specifically trained to detect lies from facial expressions, the average person is often misled into believing false and manipulated facial emotions. One reason for this is that we are “two-faced.” By this I mean that we have two different neural systems that manipulate our facial muscles. ( ①) One neural system is under voluntary control and the other works under involuntary control. ( ②) There are reported cases of individuals who have damaged the neural system that controls voluntary expressions. ( ③) They still have facial expressions, but are incapable of producing deceitful ones. ( ④) The emotion that you see is the emotion they are feeling, since they have lost the needed voluntary control to produce false facial expressions. ( ⑤) These people have injured the system that controls their involuntary expressions, so that the only changes in their demeanor you will see are actually willed expressions.\",",
+      "answer": 5
+    }
+  }
+}

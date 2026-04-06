@@ -1,0 +1,17 @@
+{
+  "year_month": "21_09",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"It was not until relatively recent times that scientists came to understand the relationships between the structural elements of materials and their properties.",
+      "raw_text": "The earliest humans had access to only a very limited number of materials, those that occur naturally: stone, wood, clay, skins, and so on. ( ①) With time, they discovered techniques for producing materials that had properties superior to those of the natural ones; these new materials included pottery and various metals. ( ②) Furthermore, it was discovered that the properties of a material could be altered by heat treatments and by the addition of other substances. ( ③) At this point, materials utilization was totally a selection process that involved deciding from a given, rather limited set of materials, the one best suited for an application based on its characteristics. ( ④) This knowledge, acquired over approximately the past 100 years, has empowered them to fashion, to a large degree, the characteristics of materials. ( ⑤) Thus, tens of thousands of different materials have evolved with rather specialized characteristics that meet the needs of our modern and complex society, including metals, plastics, glasses, and fibers.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Personal stories connect with larger narratives to generate new identities.",
+      "raw_text": "The growing complexity of the social dynamics determining food choices makes the job of marketers and advertisers increasingly more difficult. ( ①) In the past, mass production allowed for accessibility and affordability of products, as well as their wide distribution, and was accepted as a sign of progress. ( ②) Nowadays it is increasingly replaced by the fragmentation of consumers among smaller and smaller segments that are supposed to reflect personal preferences. ( ③) Everybody feels different and special and expects products serving his or her inclinations. ( ④) In reality, these supposedly individual preferences end up overlapping with emerging, temporary, always changing, almost tribal formations solidifying around cultural sensibilities, social identifications, political sensibilities, and dietary and health concerns. ( ⑤) These consumer communities go beyond national boundaries, feeding on global and widely shared repositories of ideas, images, and practices.\",",
+      "answer": 5
+    }
+  }
+}

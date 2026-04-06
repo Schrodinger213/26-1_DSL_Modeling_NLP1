@@ -1,0 +1,17 @@
+{
+  "year_month": "23_04",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Jacques Derrida argues that instead of one line between Man on the one side and Animal on the other, there is a multiple and heterogeneous border; beyond the edge of the “so-called human,” we find a heterogeneous plurality of the living.",
+      "raw_text": "Language, and the word “animal,” deceives us. The word “animal” categorizes all non-human animals and distances humans from other animals. ( ①) Seeing all other animals as one group in contrast to humans reinforces anthropocentrism, which contributes to the legitimization of practices in which other animals are used for human benefit. ( ②) To account for this multitude, using the word “animot” has been proposed. ( ③) In speech it refers to the plural, the multiplicity of animals, which is necessary because there is no one “animal.” ( ④) The “mot” in “animot” refers to the act of naming and the risks involved in drawing a distinction between human and animal by the human. ( ⑤) It reminds us of the fact that it is a word for animals, not a reference to an existing group of animals.\",",
+      "answer": 2
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Indeed, in the Middle Ages in Europe, calculating by hand and eye was sometimes seen as producing a rather shabby sort of knowledge, inferior to that of abstract thought.",
+      "raw_text": "Babylonian astronomers created detailed records of celestial movements in the heavens, using the resulting tables to sieve out irregularities and, with them, the favour of the gods. ( ①) This was the seed of what we now call the scientific method ― a demonstration that accurate observations of the world could be used to forecast its future. ( ②) The importance of measurement in this sort of cosmic comprehension did not develop smoothly over the centuries. ( ③) The suspicion was due to the influence of ancient Greeks in the era’s scholasticism, particularly Plato and Aristotle, who stressed that the material world was one of unceasing change and instability. ( ④) They emphasized that reality was best understood by reference to immaterial qualities, be they Platonic forms or Aristotelian causes. ( ⑤) It would take the revelations of the scientific revolution to fully displace these instincts, with observations of the night sky once again proving decisive.\",",
+      "answer": 3
+    }
+  }
+}

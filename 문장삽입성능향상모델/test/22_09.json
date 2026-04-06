@@ -1,0 +1,17 @@
+{
+  "year_month": "22_09",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"In particular, they define a group as two or more people who interact with, and exert mutual influences on, each other.",
+      "raw_text": "In everyday life, we tend to see any collection of people as a group. ( ①) However, social psychologists use this term more precisely. ( ②) It is this sense of mutual interaction or inter-dependence for a common purpose which distinguishes the members of a group from a mere aggregation of individuals. ( ③) For example, as Kenneth Hodge observed, a collection of people who happen to go for a swim after work on the same day each week does not, strictly speaking, constitute a group because these swimmers do not interact with each other in a structured manner. ( ④) By contrast, a squad of young competitive swimmers who train every morning before going to school is a group because they not only share a common objective (training for competition) but also interact with each other in formal ways (e.g., by warming up together beforehand). ( ⑤) It is this sense of people coming together to achieve a common objective that defines a “team”.\",",
+      "answer": 2
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"On top of the hurdles introduced in accessing his or her money, if a suspected fraud is detected, the account holder has to deal with the phone call asking if he or she made the suspicious transactions.",
+      "raw_text": "Each new wave of technology is intended to enhance user convenience, as well as improve security, but sometimes these do not necessarily go hand-in-hand. For example, the transition from magnetic stripe to embedded chip slightly slowed down transactions, sometimes frustrating customers in a hurry. ( ①) Make a service too burdensome, and the potential customer will go elsewhere. ( ②) This obstacle applies at several levels. ( ③) Passwords, double-key identification, and biometrics such as fingerprint-, iris-, and voice recognition are all ways of keeping the account details hidden from potential fraudsters, of keeping your data dark. ( ④) But they all inevitably add a burden to the use of the account. ( ⑤) This is all useful at some level ― indeed, it can be reassuring knowing that your bank is keeping alert to protect you ― but it becomes tiresome if too many such calls are received.\",",
+      "answer": 5
+    }
+  }
+}

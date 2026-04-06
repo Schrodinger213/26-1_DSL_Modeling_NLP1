@@ -1,0 +1,17 @@
+{
+  "year_month": "17_11",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Experiments show that rats display an immediate liking for salt the first time they experience a salt deficiency.",
+      "raw_text": "Both humans and rats have evolved taste preferences for sweet foods, which provide rich sources of calories. A study of food preferences among the Hadza hunter-gatherers of Tanzania found that honey was the most highly preferred food item, an item that has the highest caloric value. ( ①) Human newborn infants also show a strong preference for sweet liquids. ( ②) Both humans and rats dislike bitter and sour foods, which tend to contain toxins. ( ③) They also adaptively adjust their eating behavior in response to deficits in water, calories, and salt. ( ④) They likewise increase their intake of sweets and water when their energy and fluids become depleted. ( ⑤) These appear to be specific evolved mechanisms, designed to deal with the adaptive problem of food selection, and coordinate consumption patterns with physical needs.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"It is postulated that such contamination may result from airborne transport from remote power plants or municipal incinerators.",
+      "raw_text": "An incident in Japan in the 1950s alerted the world to the potential problems of organic mercury in fish. Factories were discharging mercury into the waters of Minamata Bay, which also harbored a commercial fishing industry. Mercury was being bioaccumulated in the fish tissue and severe mercury poisoning occurred in many people who consumed the fish. ( ①) The disabling neurological symptoms were subsequently called Minamata disease. ( ②) Control over direct discharge of mercury from industrial operations is clearly needed for prevention. ( ③) However, it is now recognized that traces of mercury can appear in lakes far removed from any such industrial discharge. ( ④) Strictly controlled emission standards for such sources are needed to minimize this problem. ( ⑤) Fish advisories have been issued for many lakes in the United States; these recommend limits on the number of times per month particular species of fish should be consumed.\",",
+      "answer": 4
+    }
+  }
+}

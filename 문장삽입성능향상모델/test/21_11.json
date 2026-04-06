@@ -1,0 +1,17 @@
+{
+  "year_month": "21_11",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Retraining current employees for new positions within the company will also greatly reduce their fear of being laid off.",
+      "raw_text": "Introduction of robots into factories, while employment of human workers is being reduced, creates worry and fear. ( ①) It is the responsibility of management to prevent or, at least, to ease these fears. ( ②) For example, robots could be introduced only in new plants rather than replacing humans in existing assembly lines. ( ③) Workers should be included in the planning for new factories or the introduction of robots into existing plants, so they can participate in the process. ( ④) It may be that robots are needed to reduce manufacturing costs so that the company remains competitive, but planning for such cost reductions should be done jointly by labor and management. ( ⑤) Since robots are particularly good at highly repetitive simple motions, the replaced human workers should be moved to positions where judgment and decisions beyond the abilities of robots are required.\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"As long as the irrealism of the silent black and white film predominated, one could not take filmic fantasies for representations of reality.",
+      "raw_text": "Cinema is valuable not for its ability to make visible the hidden outlines of our reality, but for its ability to reveal what reality itself veils ― the dimension of fantasy. ( ①) This is why, to a person, the first great theorists of film decried the introduction of sound and other technical innovations (such as color) that pushed film in the direction of realism. ( ②) Since cinema was an entirely fantasmatic art, these innovations were completely unnecessary. ( ③) And what’s worse, they could do nothing but turn filmmakers and audiences away from the fantasmatic dimension of cinema, potentially transforming film into a mere delivery device for representations of reality. ( ④) But sound and color threatened to create just such an illusion, thereby destroying the very essence of film art. ( ⑤) As Rudolf Arnheim puts it, “The creative power of the artist can only come into play where reality and the medium of representation do not coincide.”\",",
+      "answer": 4
+    }
+  }
+}

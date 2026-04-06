@@ -1,0 +1,17 @@
+{
+  "year_month": "23_09",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Because the manipulation of digitally converted sounds meant the reprogramming of binary information, editing operations could be performed with millisecond precision.",
+      "raw_text": "The shift from analog to digital technology significantly influenced how music was produced. First and foremost, the digitization of sounds ― that is, their conversion into numbers ― enabled music makers to undo what was done. ( ①) One could, in other words, twist and bend sounds toward something new without sacrificing the original version. ( ②) This “undo” ability made mistakes considerably less momentous, sparking the creative process and encouraging a generally more experimental mindset. ( ③) In addition, digitally converted sounds could be manipulated simply by programming digital messages rather than using physical tools, simplifying the editing process significantly. ( ④) For example, while editing once involved razor blades to physically cut and splice audiotapes, it now involved the cursor and mouse-click of the computer-based sequencer program, which was obviously less time consuming. ( ⑤) This microlevel access at once made it easier to conceal any traces of manipulations (such as joining tracks in silent spots) and introduced new possibilities for manipulating sounds in audible and experimental ways.\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"In the case of specialists such as art critics, a deeper familiarity with materials and techniques is often useful in reaching an informed judgement about a work.",
+      "raw_text": "Acknowledging the making of artworks does not require a detailed, technical knowledge of, say, how painters mix different kinds of paint, or how an image editing tool works. ( ①) All that is required is a general sense of a significant difference between working with paints and working with an imaging application. ( ②) This sense might involve a basic familiarity with paints and paintbrushes as well as a basic familiarity with how we use computers, perhaps including how we use consumer imaging apps. ( ③) This is because every kind of artistic material or tool comes with its own challenges and affordances for artistic creation. ( ④) Critics are often interested in the ways artists exploit different kinds of materials and tools for particular artistic effect. ( ⑤) They are also interested in the success of an artist’s attempt ― embodied in the artwork itself ― to push the limits of what can be achieved with certain materials and tools.\",",
+      "answer": 3
+    }
+  }
+}

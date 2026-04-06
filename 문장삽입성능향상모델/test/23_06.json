@@ -1,0 +1,17 @@
+{
+  "year_month": "23_06",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Instead, much like the young child learning how to play ‘nicely’, the apprentice scientist gains his or her understanding of the moral values inherent in the role by absorption from their colleagues ― socialization.",
+      "raw_text": "As particular practices are repeated over time and become more widely shared, the values that they embody are reinforced and reproduced and we speak of them as becoming ‘institutionalized’. ( ①) In some cases, this institutionalization has a formal face to it, with rules and protocols written down, and specialized roles created to ensure that procedures are followed correctly. ( ②) The main institutions of state ― parliament, courts, police and so on ― along with certain of the professions, exhibit this formal character. ( ③) Other social institutions, perhaps the majority, are not like this; science is an example. ( ④) Although scientists are trained in the substantive content of their discipline, they are not formally instructed in ‘how to be a good scientist’. ( ⑤) We think that these values, along with the values that inform many of the professions, are under threat, just as the value of the professions themselves is under threat.\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"As a result, they are fit and grow better, but they aren’t particularly long-lived.",
+      "raw_text": "When trees grow together, nutrients and water can be optimally divided among them all so that each tree can grow into the best tree it can be. If you “help” individual trees by getting rid of their supposed competition, the remaining trees are bereft. They send messages out to their neighbors unsuccessfully, because nothing remains but stumps. Every tree now grows on its own, giving rise to great differences in productivity. ( ①) Some individuals photosynthesize like mad until sugar positively bubbles along their trunk. ( ②) This is because a tree can be only as strong as the forest that surrounds it. ( ③) And there are now a lot of losers in the forest. ( ④) Weaker members, who would once have been supported by the stronger ones, suddenly fall behind. ( ⑤) Whether the reason for their decline is their location and lack of nutrients, a passing sickness, or genetic makeup, they now fall prey to insects and fungi.\",",
+      "answer": 2
+    }
+  }
+}

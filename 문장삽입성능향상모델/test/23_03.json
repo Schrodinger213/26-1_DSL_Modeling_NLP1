@@ -1,0 +1,17 @@
+{
+  "year_month": "23_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"However, while our resources come with histories of meanings, how they come to mean at a particular communicative moment is always open to negotiation.",
+      "raw_text": "The linguistic resources we choose to use do not come to us as empty forms ready to be filled with our personal intentions; rather, they come to us with meanings already embedded within them. ( ①) These meanings, however, are not derived from some universal, logical set of principles; rather, as with their shapes, they are built up over time from their past uses in particular contexts by particular groups of participants in the accomplishment of particular goals that, in turn, are shaped by myriad cultural, historical and institutional forces. ( ②) The linguistic resources we choose to use at particular communicative moments come to these moments with their conventionalized histories of meaning. ( ③) It is their conventionality that binds us to some degree to particular ways of realizing our collective history. ( ④) Thus, in our individual uses of our linguistic resources we accomplish two actions simultaneously. ( ⑤) We create their typical — historical — contexts of use and at the same time we position ourselves in relation to these contexts.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"However, human reasoning is still notoriously prone to confusion and error when causal questions become sufficiently complex, such as when it comes to assessing the impact of policy interventions across society.",
+      "raw_text": "Going beyond very simple algorithms, some AI­based tools hold out the promise of supporting better causal and probabilistic reasoning in complex domains. ( ①) Humans have a natural ability to build causal models of the world — that is, to explain why things happen — that AI systems still largely lack. ( ②) For example, while a doctor can explain to a patient why a treatment works, referring to the changes it causes in the body, a modern machine­learning system could only tell you that patients who are given this treatment tend, on average, to get better. ( ③) In these cases, supporting human reasoning with more structured AI­based tools may be helpful. ( ④) Researchers have been exploring the use of Bayesian Networks — an AI technology that can be used to map out the causal relationships between events, and to represent degrees of uncertainty around different areas — for decision support, such as to enable more accurate risk assessment. ( ⑤) These may be particularly useful for assessing the threat of novel or rare threats, where little historical data is available, such as the risk of terrorist attacks and new ecological disasters.\",",
+      "answer": 3
+    }
+  }
+}

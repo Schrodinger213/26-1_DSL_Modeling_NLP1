@@ -1,0 +1,17 @@
+{
+  "year_month": "17_09",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But the examination of the accuracy of information obtained in this manner is not a simple matter.",
+      "raw_text": "The one area in which the Internet could be considered an aid to thinking is the rapid acquisition of new information. ( ①) But this is more fictional than real. ( ②) Yes, the simple act of typing a few words into a search engine will virtually instantaneously produce links related to the topic at hand. ( ③) What one often gets is no more than abstract summaries of lengthy articles. ( ④) As a consequence, I suspect that the number of downloads of any given scientific paper has little relevance to the number of times the entire article has been read from beginning to end. ( ⑤) My advice is that if you want to do some serious thinking, then you’d better disconnect the Internet, phone, and television set and try spending twenty-four hours in absolute solitude.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"But it is no light matter to quickly and correctly pen a long and complicated composition.",
+      "raw_text": "There are many instances of rapid work on the part of the great composers; and their facility and quickness of composition causes great wonder and admiration. ( ①) But our admiration is often misdirected. ( ②) When we hear of some of the speedy writing of great works by Mozart or Mendelssohn, we might think that this speed was of the composing power as well as of pen, but, in fact, such was seldom the case. ( ③) These great musicians generally did their composition mentally without reference to pen or piano, and simply postponed the unpleasant manual labor of committing their music to paper until it became absolutely necessary. ( ④) Then they got credit for incredible rapidity of composition. ( ⑤) One has only to copy a piece of music or to try to put into notes some piece of music previously memorized, to realize this.\",",
+      "answer": 5
+    }
+  }
+}

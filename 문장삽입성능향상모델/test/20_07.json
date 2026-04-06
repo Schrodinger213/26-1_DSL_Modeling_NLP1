@@ -1,0 +1,17 @@
+{
+  "year_month": "20_07",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"That is because when you recall a real memory, you begin to reexperience some of the emotion from that event.",
+      "raw_text": "There are several broad differences in the way that liars and truth tellers discuss events. One difference is that liars say less overall than truth tellers. If you are telling the truth, the details of what happened are obvious. ( ①) If you are lying, it is not easy to conjure up lots of details. ( ②) Interestingly, truth tellers talk less about their emotions than liars do. ( ③) As a result, that emotion feels obvious to you (and would be obvious to anyone watching you). ( ④) If you are lying, though, you don’t really experience that emotion, so you describe it instead. ( ⑤) Truth tellers also talk about themselves more than liars, because people telling the truth are more focused on their own memories than liars are (who are also thinking about how their story is being perceived by others).\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"But new weapons like the atlatl (a spearthrower) and the bow effectively stored muscle­generated energy, which meant that hunters could kill big game without big biceps and robust skeletons.",
+      "raw_text": "Geographic expansion (which placed us in new environments) and cultural innovation both changed the selective pressures humans experienced. The payoff of many traits changed, and so did optimal life strategy. ( ① ) For example, when humans hunted big game 100,000 years ago, they relied on close­in attacks with thrusting spears. ( ②) Such attacks were highly dangerous and physically demanding, so in those days, hunters had to be heavily muscled and have thick bones. ( ③) That kind of body had its disadvantages ― if nothing else, it required more food ― but on the whole, it was the best solution in that situation. ( ④) Once that happened, lightly built people, who were better runners and did not need as much food, became competitively superior. ( ⑤) A heavy build was yesterday’s solution: expensive, but no longer necessary.\",",
+      "answer": 4
+    }
+  }
+}

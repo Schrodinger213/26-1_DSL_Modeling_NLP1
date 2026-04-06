@@ -1,0 +1,17 @@
+{
+  "year_month": "21_04",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Under such circumstances, recycling previously composed music was the only way to make it more durable.",
+      "raw_text": "In the classical period of European music, much musical material was de facto considered common property. ( ①) When Antonio Vivaldi presented in Venice his opera Rosmira fedele, the score was actually a pastiche in which, among his own ideas, musicologists later identified ideas by George Frederic Handel, Giovanni Battista Pergolesi and Johann Adolph Hasse, among others. ( ②) As far as recycling of segments of music initially written for other occasions into new pieces is concerned, it needs to be observed how today composers are discouraged from doing so for a number of reasons. ( ③) A practical one is that each new piece is sure to remain available, in score or as an audio file. ( ④) In the 18th century, on the contrary, once the particular occasion for performing a new piece was over, it became almost impossible to ever hear it again. ( ⑤) And if new pieces also contained ideas from other composers, that would re-enforce European musical traditions by increasing the circulation of melodies and harmonic patterns people loved to hear.",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"In this analogy, the microbes of mathematics are the earliest topics: numbers, shapes, and word problems.",
+      "raw_text": "\"In this analogy, the microbes of mathematics are the earliest topics: numbers, shapes, and word problems. The era of unicellular life lasted for about three and half billion years, dominating most of the Earth’s history. But around half a billion years ago, during the Cambrian explosion, a diversity of multicellular life including major animal groups emerged in short period. Similarly, calculus was the Cambrian explosion for mathematics. ( ①) Once it arrived, an amazing diversity of mathematical fields began to evolve. ( ②) Their lineage is visible in their calculus-based names, in adjectives like differential and integral and analytic, as in differential geometry, integral equations, and analytic number theory. ( ③) These advanced branches of mathematics are like the many branches and species of multicellular life. ( ④) Like unicellular organisms, they dominated the mathematical scene for most of its history. ( ⑤) But after the Cambrian explosion of calculus three hundred and fifty years ago, new mathematical life forms began to flourish, and they altered the landscape around them.",
+      "answer": 4
+    }
+  }
+}

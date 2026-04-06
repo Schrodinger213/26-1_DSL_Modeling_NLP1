@@ -1,0 +1,17 @@
+{
+  "year_month": "25_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"An alternative view is that we make sense of the sensations we feel and the facial expressions we see only when we attach words to them ― we develop rather than inherit our emotional concepts.",
+      "raw_text": "We experience emotions as different bodily sensations, such as a beating heart and sweaty palms; we recognize emotions in others by their facial expressions and behaviour. ( ①) One prominent idea is that we are born with a fixed set of basic emotions that are universal within our species, notably happiness, sadness, fear, surprise, disgust and anger. ( ②) Just as we attach the word gravity to our intuitive understanding about how objects move through space, we simply attach words to each of these innate and universal emotions once those words become available. ( ③) Key evidence is that children are unable to categorise facial expressions as representing different emotions until they have acquired a lexicon of words for emotions. ( ④) Before having such words, faces that we might view as angry, sad or fearful are all categorised together as ‘unpleasant’. ( ⑤) By acquiring the words for different types of emotions while experiencing sensations or observing their expressions in others, we develop a set of concepts into which those feelings can be placed.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"The rest of the time, even as individuals are trying their best to think through issues, motivational goals may bias their thought processes and bias their reasoning.",
+      "raw_text": "Everyone likes to think of themselves as behaving in an unbiased fashion most of the time. We all view ourselves similar to the blindfolded statue of Lady Justice evaluating competing claims without bias, emotions, or motivations. And yet, overwhelming psychological research suggests that such unbiased rationality is actually a fairly elusive quality in humans. ( ①) Much of the time people are on automatic pilot. ( ②) In other words, individuals are acting without reflection more often than they are thinking carefully and deliberately. ( ③) Ziva Kunda, who coined the term “motivated reasoning” to describe this phenomenon, explained that although individuals try to make well­thought­out decisions, use available evidence, and look at both sides of an issue, the process is often tainted by motivations that may be unknown to them. ( ④) Individuals’ motivations may direct them to attend more carefully to some information while ignoring other relevant facts. ( ⑤) Or they may use different strategies to evaluate information they prefer to be correct while at the same time being hypercritical of flaws in information they prefer to be wrong.\",",
+      "answer": 3
+    }
+  }
+}

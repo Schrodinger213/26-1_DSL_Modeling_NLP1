@@ -1,0 +1,17 @@
+{
+  "year_month": "25_06",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But cute and beautiful designs also have downsides.",
+      "raw_text": "Research finds that people show a strong visceral interest in and desire to approach and own cute-looking and beautiful (elegant) designs. ( ①) However, cute and beautiful designs elicit two very different motivations. ( ②) A cute product or package design elicits a nurturing motivation ― a desire to take care of and keep the product, to hold it dear to our hearts and never let it go. ( ③) The beautiful product or package design elicits a self-expressive, or signaling, motivation ― a desire to express oneself to others through product ownership. ( ④) Certain types of cute products can be associated with a lack of sophistication or seriousness, which can reduce performance expectations (lowering perceived enablement benefits). ( ⑤) Beautiful-looking designs may not attract attention over time because people become desensitized to them.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"They might be sitting still as they imagine all of this walking back and forth along their path; but they are reliving, at least in their imagination, the movement of their feet.",
+      "raw_text": "Researchers are studying how our everyday physical experiences in the world contribute to our understanding of mathematical concepts. ( ①) The experience of walking along a path, for example, can be a metaphor for thinking about arithmetic. ( ②) The path starts at some point 0 and as children walk along, every step takes them 1 unit further from the starting point; they can even take half steps or skip along two steps at a time. ( ③) If they want to imagine what it might mean to add 5 and 9, they could think of first walking 9 steps and then walking 5 more. ( ④) But that also helps them think about what 14－3 might mean because they can imagine walking backwards. ( ⑤) If they close their eyes, they might even imagine the shape of the path, the smell of the trees, and the sound that is made when they step on the dried leaves.\",",
+      "answer": 5
+    }
+  }
+}

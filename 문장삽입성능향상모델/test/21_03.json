@@ -1,0 +1,17 @@
+{
+  "year_month": "21_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"question_text\": \"In order to make some sense of this, an average wind direction over an hour is sometimes calculated, or sometimes the direction that the wind blew from the most during the hour is recorded.",
+      "raw_text": "Wind direction is usually measured through the use of a simple vane. ( ①) This is simply a paddle of some sort mounted on a spindle; when it catches the wind, it turns so that the wind passes by without obstruction. ( ②) The direction is recorded, but if you ever have a chance to watch a wind vane on a breezy day, you will notice that there is a lot of variation in the direction of wind flow ― a lot! ( ③) Sometimes the wind can blow from virtually every direction within a minute or two. ( ④) Either way, it is a generalization, and it’s important to remember that there can be a lot of variation in the data. ( ⑤) It’s also important to remember that the data recorded at a weather station give an indication of conditions prevailing in an area but will not be exactly the same as the conditions at a landscape some distance from the weather station.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Some organizations, however, are unbundling in favor of a more itemized approach sometimes called à la carte pricing.",
+      "raw_text": "Bundle pricing is packaging together two or more products, usually complementary ones, to be sold for a single price, which is usually considerably less than the sum of the prices of the individual products. ( ①) Bundle pricing facilitates customer satisfaction and, when slow­moving products are bundled with products with higher turnover, can help a company stimulate sales and increase revenues. ( ②) Selling products as a package rather than individually also may result in cost savings, so bundle pricing is commonly used for banking and travel services, computers, and automobiles with option packages. ( ③) This provides customers with the opportunity to pick and choose the products they want without having to purchase bundles that may not be the right mix for their purposes. ( ④) Furthermore, with the help of the Internet, comparison shopping has become more convenient than ever, allowing customers to price items and create their own mixes. ( ⑤) Nevertheless, bundle pricing continues to appeal to customers who prefer the convenience of a package.\",",
+      "answer": 3
+    }
+  }
+}

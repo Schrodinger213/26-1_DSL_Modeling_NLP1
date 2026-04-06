@@ -1,0 +1,17 @@
+{
+  "year_month": "20_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"At least one researcher has speculated that the ability of the new arrivals to produce more advanced clothing involving closely fitting skins was significant.",
+      "raw_text": "Why Neanderthals became extinct about 40,000 years ago to be replaced by modern humans is debated, but the two most favored theories are deteriorating climate conditions together with competition from the new arrivals. ( ①) Since the Neanderthals had already become acclimatized to cold conditions for at least 200,000 years in Europe, it may seem counterintuitive that they lost out to the new arrivals, who were not only unaccustomed to cold climate but who came from a subtropical African climate, via the Near East. ( ②) It appears that the technological superiority of Homo sapiens played a role. ( ③) The population of the new arrivals increased tenfold as the population of the existing Neanderthals decreased. ( ④) This presumably required sewing hides together, possibly in double layers, and fastening them with buttons or pegs, allowing the wearer to hunt in colder conditions. ( ⑤) In contrast, the Neanderthals may have had only a single layer or wrap­around clothing, which did not involve sophisticated tailoring or sewing.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"These constraints may be helpful to facilitate agreement, as they put pressure on parties to come to agreement.",
+      "raw_text": "Any negotiation is bounded in terms of time allocated to it, and time constraints are especially important when it comes to constitutional negotiations. ( ①) Constitutions are typically, though not always, adopted in moments of high political drama, perhaps even violent crisis. ( ②) Often there are upstream constraints that limit the amount of time available to drafters deadlines that are exogenously fixed － and cannot be evaded. ( ③) But they also bound the negotiation and prevent the parties from spelling out a complete set of arrangements, and so the constitutional bargain will of necessity be incomplete. ( ④) Negotiators may focus only on the largest, most salient issues, leaving more minor ones unresolved. ( ⑤) Time pressures contribute to the introduction of structural mistakes in the constitutional text, seeding pitfalls for the immediate post­constitution­making period.",
+      "answer": 3
+    }
+  }
+}

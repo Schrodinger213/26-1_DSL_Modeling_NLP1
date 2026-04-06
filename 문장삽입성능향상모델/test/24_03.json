@@ -1,0 +1,17 @@
+{
+  "year_month": "24_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But in the future, real­time data collection will enable insurance companies to charge pay­as­you­drive rates depending on people’s actual behavior on the road, as opposed to generalized stereotypes of certain “at­risk” groups.",
+      "raw_text": "Insurance companies are expected to err on the safe side. They calculate risks thoroughly, carefully picking and choosing the customers they insure. They are boring because their role in the economy is to shield everyone and everything from disastrous loss. ( ①) Unlike manufacturing, nothing truly revolutionary ever happens in the insurance industry. ( ②) For centuries, insurers have charged higher premiums to people in “high­risk categories” such as smokers, male drivers under the age of thirty, and extreme­sports enthusiasts. ( ③) This type of classification frequently results in biases and outright discrimination against disadvantaged groups. ( ④) Bad or high­risk individual drivers will end up paying more for insurance, regardless of whether they are men or women, young or old. ( ⑤) The Big Brother connotations are threatening, but many people might agree to the real­time monitoring of their driving behavior if it means lower rates.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"This stands in contrast to earlier figurative art, which had been as focused on representing what the artist knew about the objects and the space he or she was painting as on how they looked.",
+      "raw_text": "Almost all the figurative paintings we are familiar with now are in perspective. They present foreshortened figures and objects that diminish as they move away from the focal point of the painting. ( ①) A painting in perspective represents how the world looks to a person seeing the scene from a particular position in space. ( ②) These pictures are beautiful in their own right, but they do not represent scenes as we might see them if we were looking at them. ( ③) They are also less informative as to the layout of the space they represent. ( ④) The fact that perspective and information about spatial layout go together reveals something important about seeing. ( ⑤) Not only do we see the world through an egocentric frame but we also see it in a way that allows us to extract information about distances to, and sizes of, objects relative to us, and relative to one another.\",",
+      "answer": 2
+    }
+  }
+}

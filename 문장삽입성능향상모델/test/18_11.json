@@ -1,0 +1,17 @@
+{
+  "year_month": "18_11",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "The advent of literacy and the creation of handwritten scrolls and, eventually, handwritten books strengthened the ability of large and complex ideas to spread with high fidelity.",
+      "raw_text": "The printing press boosted the power of ideas to copy themselves. Prior to low-cost printing, ideas could and did spread by word of mouth. While this was tremendously powerful, it limited the complexity of the ideas that could be propagated to those that a single person could remember. ( ①) It also added a certain amount of guaranteed error. ( ②) The spread of ideas by word of mouth was equivalent to a game of telephone on a global scale. ( ③) But the incredible amount of time required to copy a scroll or book by hand limited the speed with which information could spread this way. ( ④) A well-trained monk could transcribe around four pages of text per day. ( ⑤) A printing press could copy information thousands of times faster, allowing knowledge to spread far more quickly, with full fidelity, than ever before.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"A round hill rising above a plain, therefore, would appear on the map as a set of concentric circles, the largest at the base and the smallest near the top.",
+      "raw_text": "A major challenge for map-makers is the depiction of hills and valleys, slopes and flatlands collectively called the topography. This can be done in various ways. One is to create an image of sunlight and shadow so that wrinkles of the topography are alternately lit and shaded, creating a visual representation of the shape of the land. ( ①) Another, technically more accurate way is to draw contour lines. ( ②) A contour line connects all points that lie at the same elevation. ( ③) When the contour lines are positioned closely together, the hill’s slope is steep; if they lie farther apart, the slope is gentler. ( ④) Contour lines can represent scarps, hollows, and valleys of the local topography. ( ⑤) At a glance, they reveal whether the relief in the mapped area is great or small: a “busy” contour map means lots of high relief.\",",
+      "answer": 3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year_month": "20_09",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"As long as you do not run out of copies before completing this process, you will know that you have a sufficient number to go around.",
+      "raw_text": "We sometimes solve number problems almost without realizing it. ( ①) For example, suppose you are conducting a meeting and you want to ensure that everyone there has a copy of the agenda. ( ②) You can deal with this by labelling each copy of the handout in turn with the initials of each of those present. ( ③) You have then solved this problem without resorting to arithmetic and without explicit counting. ( ④) There are numbers at work for us here all the same and they allow precise comparison of one collection with another, even though the members that make up the collections could have entirely different characters, as is the case here, where one set is a collection of people, while the other consists of pieces of paper. ( ⑤) What numbers allow us to do is to compare the relative size of one set with another.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Rather, it evolved naturally as certain devices were found in practice to be both workable and useful.",
+      "raw_text": "Film has no grammar. ( ①) There are, however, some vaguely defined rules of usage in cinematic language, and the syntax of film ― its systematic arrangement ― orders these rules and indicates relationships among them. ( ②) As with written and spoken languages, it is important to remember that the syntax of film is a result of its usage, not a determinant of it. ( ③) There is nothing preordained about film syntax. ( ④) Like the syntax of written and spoken language, the syntax of film is an organic development, descriptive rather than prescriptive, and it has changed considerably over the years. ( ⑤) “Hollywood Grammar” may sound laughable now, but during the thirties, forties, and early fifties it was an accurate model of the way Hollywood films were constructed.\",",
+      "answer": 4
+    }
+  }
+}

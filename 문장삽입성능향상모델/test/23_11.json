@@ -1,0 +1,17 @@
+{
+  "year_month": "23_11",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Yes, some contests are seen as world class, such as identification of the Higgs particle or the development of high temperature superconductors.",
+      "raw_text": "Science is sometimes described as a winner-take-all contest, meaning that there are no rewards for being second or third. This is an extreme view of the nature of scientific contests. ( ①) Even those who describe scientific contests in such a way note that it is a somewhat inaccurate description, given that replication and verification have social value and are common in science. ( ②) It is also inaccurate to the extent that it suggests that only a handful of contests exist. ( ③) But many other contests have multiple parts, and the number of such contests may be increasing. ( ④) By way of example, for many years it was thought that there would be “one” cure for cancer, but it is now realized that cancer takes multiple forms and that multiple approaches are needed to provide a cure. ( ⑤) There won’t be one winner ― there will be many.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"At the next step in the argument, however, the analogy breaks down.",
+      "raw_text": "Misprints in a book or in any written message usually have a negative impact on the content, sometimes (literally) fatally. ( ①) The displacement of a comma, for instance, may be a matter of life and death. ( ②) Similarly most mutations have harmful consequences for the organism in which they occur, meaning that they reduce its reproductive fitness. ( ③) Occasionally, however, a mutation may occur that increases the fitness of the organism, just as an accidental failure to reproduce the text of the first edition might provide more accurate or updated information. ( ④) A favorable mutation is going to be more heavily represented in the next generation, since the organism in which it occurred will have more offspring and mutations are transmitted to the offspring. ( ⑤) By contrast, there is no mechanism by which a book that accidentally corrects the mistakes of the first edition will tend to sell better.\",",
+      "answer": 4
+    }
+  }
+}

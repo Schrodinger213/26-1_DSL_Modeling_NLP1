@@ -1,0 +1,17 @@
+{
+  "year_month": "17_06",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"The net effect of this was that, although customers benefited, the banks lost out as their costs increased but the total number of customers stayed the same.",
+      "raw_text": "In mature markets, breakthroughs that lead to a major change in competitive positions and to the growth of the market are rare. ( ①) Because of this, competition becomes a zero sum game in which one organization can only win at the expense of others. ( ②) However, where the degree of competition is particularly intense a zero sum game can quickly become a negative sum game, in that everyone in the market is faced with additional costs. ( ③) As an example of this, when one of the major high street banks in Britain tried to gain a competitive advantage by opening on Saturday mornings, it attracted a number of new customers who found the traditional Monday-Friday bank opening hours to be a constraint. ( ④) However, faced with a loss of customers, the competition responded by opening on Saturdays as well. ( ⑤) In essence, this proved to be a negative sum game.\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Human beings discovered this art thousands of years ago, and they have invented several devices to make it easier and faster.",
+      "raw_text": "In fiber processing the word ‘spinning’ means two quite different things. ( ①) One is the formation of individual fibers by squeezing a liquid through one or more small openings in a nozzle called a spinneret and letting it harden. ( ②) Spiders and silkworms have been spinning fibers in this way for millions of years, but chemists and engineers learned the procedure from them only about a century ago. ( ③) In the other kind of spinning ― sometimes called throwing to prevent confusion with the first kind ― two or more fibers are twisted together to form a thread. ( ④) The ancient distaff and spindle are examples that were replaced by the spinning wheel in the Middle Ages. ( ⑤) Later came the spinning jenny, the water frame, and Crompton’s mule ― spinning machines that became symbols of the Industrial Revolution.\"",
+      "answer": 4
+    }
+  }
+}

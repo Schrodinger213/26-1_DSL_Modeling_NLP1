@@ -1,0 +1,11 @@
+{
+  "year_month": "25_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But with the emerging mass automobility in the first decades of the twentieth century, the negative effects of human agency behind the steering wheel — accidents for example — became a serious topic of concern.",
+      "raw_text": "Since its invention at the end of the nineteenth century, the automobile remained a machine that had to be controlled by a human driver. ( ①) Without human control of steering wheel, gas pedal and brakes none of the billions of miles could have been traversed by the billions of cars in the world: A car always needed the driving skills of a human to fulfill its function. ( ②) Without a driver, it would have been only an immobile artifact, left to stand still in its parking lot. ( ③) In the early years of motoring, this necessity of a human driver was not seen as a barrier. ( ④) Manual driving promised to fulfill the human dream of individual mobility and freedom, of self­guidance, of autonomy. ( ⑤) It is no surprise that the fantasy of a self­driving car, a car that can navigate without a human driver, can be dated to this period.\",",
+      "answer": 5
+    }
+  }
+}

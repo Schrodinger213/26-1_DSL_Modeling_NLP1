@@ -1,0 +1,17 @@
+{
+  "year_month": "17_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Should two ideas directly contradict one another, “resistance occurs” and “concepts become forces when they resist one another.”",
+      "raw_text": "According to Johann Herbart, a German philosopher, ideas form as information from the senses combines. The term he used for ideas — Vorsfellung — encompasses thoughts, mental images, and even emotional states. These make up the entire content of the mind, and Herbart saw them not as static but dynamic elements, able to move and interact with one another. ( ① ) Ideas, he said, can attract and combine with other ideas or feelings, or repulse them, rather like magnets. ( ② ) Similar ideas, such as a color and tone, attract each other and combine to form a more complex idea. ( ③ ) However, if two ideas are unalike, they may continue to exist without association. ( ④ ) This causes them to weaken over time, so that they eventually sink below the “threshold of consciousness.” ( ⑤ ) They repel one another with an energy that propels one of them beyond consciousness, into a place that Herbart referred to as “a state of tendency”; and we now know as “the unconscious.”\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"In order to lighten the weight of the logs to be shifted, some inventive soul cut two cross sections out of a log and put a pole through the middle of both, making a wheel and axle.",
+      "raw_text": "The wheel has been around five thousand years, more or less, so archaeologists tell us. ( ① ) Someone of our forefathers early on noticed that a round log was easier to roll than to carry. ( ② ) The next step was to figure out that heavy objects could be moved by rolling them on three logs, keeping two logs under the load and shifting the log that rolled out the back up to the front. ( ③ ) The next step was to fit a platform on the axle in such a way that the axle stayed in one place and the wheels turned round and round. ( ④ ) This ancient inventor had thus invented the wagon that five thousand years later became a modern car. ( ⑤ ) The wheel business began, speculatively, in Mesopotamia and from there spread to the rest of the Old World — Europe, Africa, and Asia.\",",
+      "answer": 3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year_month": "18_07",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"At the end of the War, however, a transition began that replaced old­style farming with production systems that were much more intensive.",
+      "raw_text": "What was it that prompted scientists to become interested in the way we treat animals? Before the Second World War, agricultural operations in the Western world consisted of traditional family­run farms. ( ① ) These were small scale and were typically dependent on manual labour to work the land and tend the animals. ( ② ) There was a general view within society that the farmers cared for their livestock because they were closely tied to the farmers’ livelihood. ( ③ ) Animals that had previously spent large parts of the year outdoors were now confined to indoor facilities. ( ④ ) By keeping livestock in windowless sheds and using artificial lighting and temperature control, growing seasons could be prolonged and it became possible to produce greater quantities of meat, milk, and eggs. ( ⑤ ) The human contact with individual animals, however, was lost.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"So, using a pointed stick, they marked the soft clay with signs that showed its contents.",
+      "raw_text": "Writing, like so many inventions, came about by accident, and this one happened on the back of an envelope. ( ① ) About 6,000 years ago in Mesopotamia, a group of people known as the Sumerians invented a new way of keeping track of trade. ( ② ) They made clay tokens shaped like animals, jars, and other goods, and recorded deals by wrapping the tokens up in clay envelopes. ( ③ ) Once they’d sealed an envelope, they could no longer see what was inside it. ( ④ ) It didn’t take them long to realize that, once they’d done this, they didn’t need the tokens any more: just the marked envelope would do. ( ⑤ ) So by about 3100 BC, the envelopes had turned into simple squares of clay recording trade deals in symbols.\",",
+      "answer": 4
+    }
+  }
+}

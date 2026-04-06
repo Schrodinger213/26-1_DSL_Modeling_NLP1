@@ -1,0 +1,17 @@
+{
+  "year_month": "19_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "However, newspapers could be posted free of charge, and this provided a loophole for thrifty Victorians.",
+      "raw_text": "The ancient Greek historian Aeneas the Tactician suggested conveying a secret message by pricking tiny holes under particular letters in an apparently ordinary page of text. Those letters would spell out a secret message, easily read by the intended receiver. ( ①) However, any other person who stared at the page would probably be unaware of pinpricks and thus the secret message. ( ②) Two thousand years later, British letter writers used exactly the same method, not to achieve secrecy but to avoid paying excessive postage costs. ( ③) Before the establishment of the postage system in the mid­1800s, sending a letter cost about a shilling for every hundred miles, beyond the means of most people. ( ④) Instead of writing and sending letters, people began to use pinpricks to spell out a message on the front page of a newspaper. ( ⑤) They could then send the newspaper through the post without having to pay a penny.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"What if, instead of walking over and opening the refrigerator, the child simply says, “I want an apple,” and his mother hands him an apple?",
+      "raw_text": "Many behaviors alter or change the environment through physical actions intended to achieve a desired result. For example, a hungry child might walk toward the refrigerator and open it to obtain an apple. ( ①) The child’s behavior directly changes the environment in order to achieve the ultimate consequence (obtaining an apple). ( ②) In this case, the first effect made is on the behavior of another person. ( ③) The child has acted indirectly upon the environment, from which the ultimate consequence of his behavior (the apple) emerges. ( ④) This child engaged in a behavior of producing a certain pattern of sounds that resulted in his mother bringing him an apple. ( ⑤) The apple reached the child as a result of a complex series of events that included the behavior of both the speaker and the listener.\",",
+      "answer": 2
+    }
+  }
+}

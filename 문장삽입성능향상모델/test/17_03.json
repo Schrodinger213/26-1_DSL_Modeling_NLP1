@@ -1,0 +1,17 @@
+{
+  "year_month": "17_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Twenty­five years ago, The Road Less Traveled, by psychiatrist M. Scott Peck, was just another psychology/relationship book lying unnoticed on bookstore shelves.\"",
+      "raw_text": "\"The movie industry is obviously affected by personal recommendations. Even though well over a billion dollars is spent every year on promoting new movies, people talking to people is what really counts. ( ①) According to Marvin Antonowsky, head of marketing for Universal Pictures, “Word of mouth is like wildfire.” ( ②) This point is well illustrated by the number of low­budget movies that have succeeded with little or no advertising ― and by the number of big­budget flops. ( ③) Like the movies, book publishing is another industry where lots of money is traditionally spent on advertising but can’t begin to compete with the power of friends telling friends about their discoveries. ( ④) Then a few people read it, told their friends, and started a chain reaction that is still going on. ( ⑤) Today, there are well over two million copies in print.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"An object smaller than the distance between waves is a poor receiver for those waves.\"",
+      "raw_text": "Infrasound has the special characteristic of traveling well in the ground or water; in fact, the waves of an earthquake can be thought of as a form of infrasound. ( ①) Because sound travels much faster in ground than in air, ground­borne vibrations, if perceived, can serve as an early warning system, arriving well before airborne sound from the same source arrives. ( ②) Infrasound dissipates less rapidly in air, making it ideal for long­distance communication. ( ③) Perception of infrasound, however, presents some specific problems. ( ④) Thus, infrasonic receivers need to be large and tend to be found on the large animals able to generate infrasound. ( ⑤) This is probably the reason that infrasonic communication is used by only a few animals, and the best understood infrasonic communication system is the African elephants’.\"",
+      "answer": 4
+    }
+  }
+}

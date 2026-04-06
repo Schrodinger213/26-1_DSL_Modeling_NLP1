@@ -1,0 +1,17 @@
+{
+  "year_month": "22_03",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But many signals, as they are passed from generation to generation by whatever means, go through changes that make them either more elaborate or simply different.",
+      "raw_text": "Many of the ritualized displays performed by animals look so bizarre to us that we wonder how they came about. ( ①) Most of the various forms of signaling that are used by different species of animals have not arisen afresh in each separate species. ( ②) As one species evolves into another, particular forms of signaling may be passed on, owing to the effects of both genes and learning or experience. ( ③) Some signals have significance across many species, and so remain much the same over generations and in a number of species. ( ④) If we examine closely related species, we can often see slight variations in a particular display and we can piece together an explanation for the spread of the display across species. ( ⑤) Some very elaborate displays may have begun as simpler versions of the same behavioral pattern that became more elaborate as they developed and were passed on from generation to generation.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"If the goal is to figure out how best to cover a set curriculum — to fill students with facts — then it might seem appropriate to try to maximize time on task, such as by assigning homework.",
+      "raw_text": "Carole Ames, dean of the college of education at Michigan State University, points out that it isn’t “quantitative changes in behavior” (such as requiring students to spend more hours in front of books or worksheets) that help children to learn better. ( ①) Rather, it’s “qualitative changes in the ways students view themselves in relation to the task, engage in the process of learning, and then respond to the learning activities and situation.” ( ②) In turn, these attitudes and responses on the part of students emerge from the way teachers think about learning and, as a result, the ways they’ve organized their classrooms. ( ③) But that’s unlikely to have a positive effect on the critical variables that Ames identifies. ( ④) Perhaps it makes sense to see education as being less about how much the teacher covers and more about what the students can be helped to discover. ( ⑤) More time won’t do a thing to bring about that shift.\",",
+      "answer": 3
+    }
+  }
+}

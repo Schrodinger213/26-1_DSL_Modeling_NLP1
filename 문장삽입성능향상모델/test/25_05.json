@@ -1,0 +1,17 @@
+{
+  "year_month": "25_05",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Yet this, the increasingly collective nature of science, is often missed in stories of individual genius, whether Newton sitting under an apple tree or Einstein writing at night after his job.",
+      "raw_text": "For most of history science was secretive, obscure and often considered indistinguishable from magic. ( ①) Modern science by contrast combines observation, interpretation and action in forms that collectivize the knowledge gained and institutionalizes them in labs, centres, disciplines, funds and stored memories. ( ②) As a collective, science polices itself, as happened in 2018 when a Chinese scientist, He Jiankui, announced the birth of twin girls with edited genomes, and was met with a storm of disapproval. ( ③) This open and collective nature was understood early in the history of modern science. ( ④) Joseph Glanvill was one of its first theorists, arguing in the 1660s that ‘free and ingenious exchange of the reasons of our particular sentiments’ is the best method of discovering truth and improving knowledge. ( ⑤) But the more we know, the more collective science looks, dependent on networks of collaborators, supporters and colleagues.\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"In contrast, introductory social science texts often describe their subjects as a series of competing perspectives.",
+      "raw_text": "Social scientists find it harder to agree than do natural scientists. ( ①) Researchers at the leading edge of physics, for example, may argue fiercely, but there is sufficient consensus among the discipline’s scholars for an introductory physics textbook to state with authority the basic knowledge that is accepted by the field. ( ②) There are benefits to stressing what divides us. ( ③) By taking specific emphases to their logical conclusions, we can readily perceive the arguments that need to be resolved if we are to explain this or that aspect of the social world. ( ④) Like politicians in elections, advocates of particular schools try to put ‘clear blue water’ between themselves and their rivals. ( ⑤) But, like politicians in power, when the same advocates get round to doing sociology (rather than just advertising their brand of it) they tend to fall back to a common middle ground.\",",
+      "answer": 2
+    }
+  }
+}

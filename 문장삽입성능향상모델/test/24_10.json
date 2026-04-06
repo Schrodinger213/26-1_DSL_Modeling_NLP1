@@ -1,0 +1,17 @@
+{
+  "year_month": "24_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But what if memories about news stories are faulty and distort, forget, or invent what was actually reported?",
+      "raw_text": "Memory often plays tricks. ( ①) According to Mlodinow, we give “unwarranted importance to memories that are the most vivid and hence most available for retrieval — our memory makes it easy to remember the events that are unusual and striking not the many events that are normal and dull.” ( ②) The self­serving bias works because, as Trivers observes, “There are also many processes of memory that can be biased to produce welcome results. Memories are continually distorting in self­serving ways.” ( ③) A recent study argues that several forms of cognitive bias cause distortions in storing and retrieving memories. ( ④) This, in turn, has a bearing on theories of agenda setting, priming, and framing, which argue that how people respond to the news is strongly influenced by what is most easily and readily accessible from their memories. ( ⑤) In such cases, it may be the manipulation of memories in individual minds that primes, frames, and sets the agenda, not the original news stories.\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"We are also able to use the cerebellum to anticipate what our actions would be even if we don’t actually take them.",
+      "raw_text": "One way to catch a fly ball is to solve all the differential equations governing the ball’s trajectory as well as your own movements and at the same time reposition your body based on those solutions. ( ①) Unfortunately, you don’t have a differential equation­solving device in your brain, so instead you solve a simpler problem: how to place the glove most effectively between the ball and your body. ( ②) The cerebellum assumes that your hand and the ball should appear in similar relative positions for each catch. ( ③) So, if the ball is dropping too fast and your hand appears to be going too slowly, it will direct your hand to move more quickly to match the familiar relative position. ( ④) These simple actions by the cerebellum to map sensory inputs onto muscle movements enable us to catch the ball without solving any differential equations. ( ⑤) Your cerebellum might tell you that you could catch the ball but you’re likely to crash into another player, so maybe you should not take this action.\",",
+      "answer": 5
+    }
+  }
+}

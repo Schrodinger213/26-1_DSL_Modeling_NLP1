@@ -1,0 +1,17 @@
+{
+  "year_month": "18_04",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"But again, not every city has taken advantage of these opportunities.",
+      "raw_text": "Urbanization has been taking place since the Neolithic Revolution, when agriculture enabled food surpluses to create a division of labor in settlements. ( ①) The unlocking of human ingenuity to work on technology, trade, and urban culture has created ever-expanding opportunities in cities. ( ②) However, while some cities took advantage of these new opportunities, many remained little more than rural trading posts. ( ③) Urban opportunities accelerated with the Industrial Revolution and more recently with the globalization of the economy. ( ④) Some cities, such as Liverpool, Philadelphia, and Pittsburgh, have struggled to adapt to the new opportunities and have relied for too long on outmoded methods of industrial production. ( ⑤) Yet other cities, such as Manchester and New York, have made the transition and are thriving.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"The Maasai, however, are a small minority, and their communally held lands have often been taken by outsiders.",
+      "raw_text": "Since the 1970s, more and more Maasai have given up the traditional life of mobile herding and now dwell in permanent huts. ( ①) This trend was started by government policies that encouraged subdivision of commonly held lands. ( ②) In the 1960s, conventional conservation wisdom held that the Maasai’s roaming herds were overstocked, degrading the range and Amboseli’s fever-tree woodlands. ( ③) Settled, commercial ranching, it was thought, would be far more efficient. ( ④) The Maasai rejected the idea at first — they knew they could not survive dry seasons without moving their herds to follow the availability of water and fresh grass. ( ⑤) As East Africa’s human population grows, Maasai people are subdividing their lands and settling down, for fear of otherwise losing everything.\",",
+      "answer": 5
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year_month": "24_11",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Without any special legal protection for trade secrets, however, the secretive inventor risks that an employee or contractor will disclose the proprietary information.",
+      "raw_text": "Trade secret law aims to promote innovation, although it accomplishes this objective in a very different manner than patent protection. ( ①) Notwithstanding the advantages of obtaining a patent, many innovators prefer to protect their innovation through secrecy. ( ②) They may believe that the cost and delay of seeking a patent are too great or that secrecy better protects their investment and increases their profit. ( ③) They might also believe that the invention can best be utilized over a longer period of time than a patent would allow. ( ④) Once the idea is released, it will be “free as the air” under the background norms of a free market economy. ( ⑤) Such a predicament would lead any inventor seeking to rely upon secrecy to spend an inordinate amount of resources building high and impassable fences around their research facilities and greatly limiting the number of people with access to the proprietary information.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"In reality, objects do not conform to a linear lifecycle model; instead, they undergo breakdowns, await repairs, are stored away, or find themselves relegated to the basement, only to be rediscovered and repurposed later.",
+      "raw_text": "By their very nature, the concepts of maintenance and repair are predominantly examined from a process-oriented perspective. ( ①) The focus in related scholarly discourse often revolves around the lifespan or lifecycle of objects and technologies. ( ②) In this context, maintenance and repair are considered practices that have the potential to prolong the existence of objects, ensuring their sustained utilization over an extended period. ( ③) Krebs and Weber critically engage with anthropomorphic metaphors that imply a biography of things, appropriately highlighting that conventional understanding of the lifecycle of a technology, from its acquisition to its disposal from the household, provides an incomplete definition. ( ④) Additionally, objects may enter recycling or second-hand cycles, leading to a dynamic afterlife marked by diverse applications. ( ⑤) As such, the life of an object exhibits a far more complicated and adaptive path than a simplistic linear progression.\",",
+      "answer": 4
+    }
+  }
+}

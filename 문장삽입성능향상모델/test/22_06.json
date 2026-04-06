@@ -1,0 +1,17 @@
+{
+  "year_month": "22_06",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Also, it has become difficult for companies to develop new pesticides, even those that can have major beneficial effects and few negative effects.",
+      "raw_text": "Simply maintaining yields at current levels often requires new cultivars and management methods, since pests and diseases continue to evolve, and aspects of the chemical, physical, and social environment can change over several decades. ( ①) In the 1960s, many people considered pesticides to be mainly beneficial to mankind. ( ②) Developing new, broadly effective, and persistent pesticides often was considered to be the best way to control pests on crop plants. ( ③) Since that time, it has become apparent that broadly effective pesticides can have harmful effects on beneficial insects, which can negate their effects in controlling pests, and that persistent pesticides can damage non-target organisms in the ecosystem, such as birds and people. ( ④) Very high costs are involved in following all of the procedures needed to gain government approval for new pesticides. ( ⑤) Consequently, more consideration is being given to other ways to manage pests, such as incorporating greater resistance to pests into cultivars by breeding and using other biological control methods.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"This makes sense from the perspective of information reliability.",
+      "raw_text": "The dynamics of collective detection have an interesting feature. Which cue(s) do individuals use as evidence of predator attack? In some cases, when an individual detects a predator, its best response is to seek shelter. ( ①) Departure from the group may signal danger to nonvigilant animals and cause what appears to be a coordinated flushing of prey from the area. ( ②) Studies on dark-eyed juncos (a type of bird) support the view that nonvigilant animals attend to departures of individual group mates but that the departure of multiple individuals causes a greater escape response in the nonvigilant individuals. ( ③) If one group member departs, it might have done so for a number of reasons that have little to do with predation threat. ( ④) If nonvigilant animals escaped each time a single member left the group, they would frequently respond when there was no predator (a false alarm). ( ⑤) On the other hand, when several individuals depart the group at the same time, a true threat is much more likely to be present.\",",
+      "answer": 3
+    }
+  }
+}

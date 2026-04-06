@@ -1,0 +1,17 @@
+{
+  "year_month": "24_09",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"If not, the robot might endlessly chase itself rather than the blocks.",
+      "raw_text": "People involved in the conception and engineering of robots designed to perceive and act know how fundamental is the ability to discriminate oneself from other entities in the environment. Without such an ability, no goal-oriented action would be possible. ( ①) Imagine that you have to build a robot able to search for blocks scattered in a room in order to pile them. ( ②) Even this simple task would require that your machine be able to discriminate between stimulation that originates from its own machinery and stimulation that originates from the blocks in the environment. ( ③) Suppose that you equip your robot with an artificial eye and an artificial arm to detect, grab, and pile the blocks. ( ④) To be successful, your machine will have to have some built-in system enabling it to discriminate between the detection of a block and the detection of its own arm. ( ⑤) Your robot would engage in circular, self-centered acts that would drive it away from the target or external goal.\",",
+      "answer": 5
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Unfortunately, at the scales, accuracy, and precision most useful to protected area management, the future not only promises to be unprecedented, but it also promises to be unpredictable.",
+      "raw_text": "To decide whether and how to intervene in ecosystems, protected area managers normally need a reasonably clear idea of what future ecosystems would be like if they did not intervene. ( ①) Management practices usually involve defining a more desirable future condition and implementing management actions designed to push or guide ecosystems toward that condition. ( ②) Managers need confidence in the likely outcomes of their interventions. ( ③) This traditional and inherently logical approach requires a high degree of predictive ability, and predictions must be developed at appropriate spatial and temporal scales, often localized and near-term. ( ④) To illustrate this, consider the uncertainties involved in predicting climatic changes, how ecosystems are likely to respond to climatic changes, and the likely efficacy of actions that might be taken to counter adverse effects of climatic changes. ( ⑤) Comparable uncertainties surround the nature and magnitude of future changes in other ecosystem stressors.\",",
+      "answer": 4
+    }
+  }
+}

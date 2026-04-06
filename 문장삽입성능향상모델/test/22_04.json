@@ -1,0 +1,17 @@
+{
+  "year_month": "22_04",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"At the same time, the lack of knowledge proved to be important for stabilizing political and social order.",
+      "raw_text": "Power and knowledge, as well as ignorance, are interconnected in a productive and constitutive relationship. ( ①) Rulers know that power cannot be executed without knowledge — mortality tables, tax data, and the like are crucial to running an effective public administration — and conquerors have understood that information is essential for dominating a territory. ( ②) Since the twentieth century, Western societies have defined themselves as knowledge societies, where knowledge is essential for social organization and productivity. ( ③) For instance, secrets were essential to creating legitimacy in the early modern period, when individuals believed the world was created and ruled by divine power. ( ④) By concealing the circumstances of their decisions, rulers cultivated a special aura that set them apart from ordinary people and made them seem more like unknowable gods. ( ⑤) The complementary relationship between knowledge and ignorance is perhaps most exposed in transitional societies seeking to first disrupt and then stabilize social and political order.\",",
+      "answer": 3
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"By a fortunate coincidence, elements and materials that we use in large amounts need less natural concentration than those that we use in small amounts.",
+      "raw_text": "Ore deposits represent work that nature does for us. ( ①) For instance, Earth’s crust contains an average of about 55 ppm (parts per million) of copper, whereas copper ore deposits must contain about 5,000 ppm (0.5%) copper before we can mine them. ( ②) Thus, geologic processes need to concentrate the average copper content of the crust by about 100 times to make a copper ore deposit that we can use. ( ③) We then use industrial processes to convert copper ore into pure copper metal, an increase of about 200 times. ( ④) Thus, we are likely to have larger deposits of mineral commodities that we use in large amounts. ( ⑤) As long as energy costs remain high, the relation between work that we can afford to do and work that we expect nature to do will control the lower limit of natural concentrations that we can exploit, and this puts very real limits on our global mineral resources.\",",
+      "answer": 4
+    }
+  }
+}

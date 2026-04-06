@@ -1,0 +1,17 @@
+{
+  "year_month": "22_10",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"However, after all the available materials on the Earth’s surface, mostly iron, had combined with the free oxygen, it began to appear in the atmosphere in sizable quantities.",
+      "raw_text": "Water molecules circulate through the atmosphere as a result of evaporation. ( ①) As water molecules rise high up in the atmosphere, they may split up into their constituent chemical elements, hydrogen and oxygen, under the influence of sunlight. ( ②) Whereas the much heavier oxygen either remains in the atmosphere or is captured on the Earth’s surface, the hydrogen tends to escape into space, because it is so light that Earth’s gravity cannot retain it. ( ③) As long as there was little or no free oxygen in the atmosphere that could capture hydrogen before it escaped into the cosmos, this process would have continued unhindered. ( ④) As soon as this happened, the free oxygen would have captured most of the free hydrogen by forming water molecules again, thus slowing down the loss of hydrogen. ( ⑤) Over the course of time, this process would have helped to retain water on Earth, while it also contributed to the emergence of oxygen in the atmosphere.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Charred bones or even carbon deposits from an ancient campfire can be informative documents to people who know how to read them.",
+      "raw_text": "The evolutionary history of a species or a disease is like any other kind of history. ( ①) There is no experiment, in the usual sense, that we can do now to decide how long ago our ancestors first started to use fires for cooking or other purposes and what subsequent evolutionary effects that change may have had. ( ②) History can be investigated only by examining the records it has left. ( ③) Likewise, the chemical structure of proteins and DNA may be read to reveal relationships among now strikingly different organisms. ( ④) Until a time machine is invented, we will not be able to go back and watch the evolution of major traits, but we can nonetheless reconstruct prehistoric events by the records they left in fossils, carbon traces, structures, and behavioral tendencies, as well as protein and DNA structures. ( ⑤) Even when we cannot reconstruct the history of a trait, we can often still be confident that it was shaped by natural selection.\",",
+      "answer": 3
+    }
+  }
+}

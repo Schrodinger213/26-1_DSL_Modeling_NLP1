@@ -1,0 +1,17 @@
+{
+  "year_month": "24_05",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"The norms of objectivity were constructed not because their creators thought most humans could be ‘empty’ of bias.",
+      "raw_text": "Emotional response to the world is an inherent part of ethics. In ethics, appeals to compassion and empathy can and should be part of rational arguments about ethical decisions. Moreover, the best practices of objectivity often combine partiality and impartiality. ( ①) In a trial, the partiality of the prosecutor and the defense attorney (and the parties they represent) occurs within a larger impartial context. ( ②) A judge or jury puts partial arguments to the test of objective evidence and to the impartial rules of law. ( ③) Ideally, what is fair and objective emerges during a trial where partialities make their case and are judged by objective norms. ( ④) The reverse is true: the norms were constructed because of an acute awareness of human bias, because it is evident. ( ⑤) Rather than conclude that objectivity is impossible because bias is universal, scientists, journalists, and others concluded the opposite: we biased humans need the discipline of objectivity to reduce the ineliminable presence of bias.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"Cats ‘pay’ for this nighttime accuracy with less accurate daytime vision and an inability to focus on close objects.",
+      "raw_text": "The fact that cats’ eyes glow in the dark is part of their enhanced light­gathering efficiency; there is a reflective layer behind the retina, so light can hit the retina when it enters the eye, or when it is reflected from behind the retina. ( ①) Light that manages to miss the retina exits the eye and creates that ghostly glow. ( ②) When cats’ light­gathering ability is combined with the very large population of rods in their eyes, the result is a predator that can see exceptionally well in the dark. ( ③) This may seem counterproductive; what is the point of seeing a mouse in the dark if, in that final, close moment, the cat can’t focus on it? ( ④) Tactile information comes into play at this time; cats can move their whiskers forward and use them to get information about objects within the grasp of their jaws. ( ⑤) So the next time you see a cat seeming to nap in the bright sunlight, eyes half­closed, remember that it may simply be shielding its retina from a surplus of light.\",",
+      "answer": 3
+    }
+  }
+}

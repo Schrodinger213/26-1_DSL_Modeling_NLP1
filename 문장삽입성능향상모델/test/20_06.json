@@ -1,0 +1,17 @@
+{
+  "year_month": "20_06",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"Compounding the difficulty, now more than ever, is what ergonomists call information overload, where a leader is overrun with inputs ― via e-mails, meetings, and phone calls ― that only distract and confuse her thinking.",
+      "raw_text": "Clarity is often a difficult thing for a leader to obtain. Concerns of the present tend to seem larger than potentially greater concerns that lie farther away. ( ①) Some decisions by their nature present great complexity, whose many variables must come together a certain way for the leader to succeed. ( ②) Alternatively, the leader’s information might be only fragmentary, which might cause her to fill in the gaps with assumptions ― sometimes without recognizing them as such. ( ③) And the merits of a leader’s most important decisions, by their nature, typically are not clear-cut. ( ④) Instead those decisions involve a process of assigning weights to competing interests, and then determining, based upon some criterion, which one predominates. ( ⑤) The result is one of judgment, of shades of gray; like saying that Beethoven is a better composer than Brahms.\",",
+      "answer": 2
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"When the team painted fireflies’ light organs dark, a new set of bats took twice as long to learn to avoid them.",
+      "raw_text": "Fireflies don’t just light up their behinds to attract mates, they also glow to tell bats not to eat them. This twist in the tale of the trait that gives fireflies their name was discovered by Jesse Barber and his colleagues. The glow’s warning role benefits both fireflies and bats, because these insects taste disgusting to the mammals. ( ①) When swallowed, chemicals released by fireflies cause bats to throw them back up. ( ②) The team placed eight bats in a dark room with three or four fireflies plus three times as many tasty insects, including beetles and moths, for four days. ( ③) During the first night, all the bats captured at least one firefly. ( ④) But by the fourth night, most bats had learned to avoid fireflies and catch all the other prey instead. ( ⑤) It had long been thought that firefly bioluminescence mainly acted as a mating signal, but the new finding explains why firefly larvae also glow despite being immature for mating.\",",
+      "answer": 5
+    }
+  }
+}

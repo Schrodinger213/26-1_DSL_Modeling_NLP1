@@ -1,0 +1,17 @@
+{
+  "year_month": "19_09",
+  "questions": {
+    "38": {
+      "number": 38,
+      "box_text": "\"The field of international politics is, however, dominated by states and other powerful actors (such as multinational corporations) that have priorities other than human rights.",
+      "raw_text": "There is obviously a wide gap between the promises of the Universal Declaration of Human Rights in 1948 and the real world of human-rights violations. In so far as we sympathize with the victims, we may criticize the UN and its member governments for failing to keep their promises. ( ①) However, we cannot understand the gap between human-rights ideals and the real world of human-rights violations by sympathy or by legal analysis. ( ②) Rather, it requires investigation by the various social sciences of the causes of social conflict and political oppression, and of the interaction between national and international politics. ( ③) The UN introduced the concept of human rights into international law and politics. ( ④) It is a leading feature of the human-rights field that the governments of the world proclaim human rights but have a highly variable record of implementing them. ( ⑤) We must understand why this is so.\",",
+      "answer": 4
+    },
+    "39": {
+      "number": 39,
+      "box_text": "\"So, there was a social pressure for art to come up with some vocation that both distinguished it from science and, at the same time, made it equal in stature to science.",
+      "raw_text": "Representational theories of art treat the work of the artist as similar to that of the scientist. Both, so to speak, are involved in describing the external world. ( ①) But by the nineteenth century, any comparison between the scientist and the artist was bound to make the artist look like a poor relation in terms of making discoveries about the world or holding a mirror up to nature. ( ②) Here, science clearly had the edge. ( ③) The notion that art specialized in the expression of the emotions was particularly attractive in this light. ( ④) It rendered unto science its own ― the exploration of the objective world ― while saving something comparably important for art to do ― to explore the inner world of feeling. ( ⑤) If science held the mirror up to nature, art turned a mirror at the self and its experiences.\",",
+      "answer": 3
+    }
+  }
+}
